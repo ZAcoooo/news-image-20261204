@@ -21,6 +21,8 @@ node --experimental-strip-types /bot/main.ts
 
 The Node 22 entrypoint uses built-in modules and writes `/output/entry.png`. Set `MAKEFUN_OUTPUT_DIR` to choose another output directory.
 
+Before creating the output directory, the launcher checks that the asset has a complete PNG header, a valid PNG signature, 1024 × 1024 IHDR dimensions, and a size of at most 1 MiB.
+
 ## Provenance and licenses
 
 The entrant approved the World Dispatch redesign in a separate local conversation. The packaged artwork was rendered from the exported drawing list with a Pillow renderer written for this rebuild, using the original December 4 map code and data.
